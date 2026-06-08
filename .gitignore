@@ -11,6 +11,9 @@ venv/
 .idea/
 *.iml
 
+# Vs Code
+.vscode/
+
 # Generated files
 video.mp4
 video_*.mp4
