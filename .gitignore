@@ -13,7 +13,10 @@ venv/
 
 # Generated files
 video.mp4
+video_*.mp4
 *.mp4
+generated_videos/
 *.log
 
 old_request.py
+old_app.py
