@@ -174,26 +174,6 @@ Flask-приложение предоставляет REST API:
 
 ## Устранение неполадок
 
-### Долго висит «Scanning folder for Git repositories…» в Cursor / VS Code
-
-Сам репозиторий в порядке — `git status` в терминале отрабатывает быстро. Зависание обычно связано с тем, что редактор сканирует **родительские или вложенные папки** в поиске Git-репозиториев.
-
-**Что сделать:**
-
-1. Открывайте именно папку `PErr10_3`, а не родительский каталог `dz_prompt` или `pycharm`
-2. В настройках Cursor/VS Code (`settings.json`) добавьте:
-
-```json
-{
-  "git.autoRepositoryDetection": false,
-  "git.openRepositoryInParentFolders": "never",
-  "git.repositoryScanMaxDepth": 1
-}
-```
-
-3. Перезагрузите окно: `Ctrl+Shift+P` → **Developer: Reload Window**
-4. Если не помогло — проверьте, что Git установлен и доступен: `git --version` в терминале
-
 ### `API_KEY не найден в .env`
 
 Убедитесь, что файл `.env` лежит в корне проекта рядом с `app.py` и содержит строку `API_KEY=...` без кавычек и лишних пробелов.
@@ -225,4 +205,4 @@ httpx
 
 ## Лицензия
 
-Учебный проект. Использование API ProxyAPI регулируется условиями сервиса [proxyapi.ru](https://proxyapi.ru).
+Использование API ProxyAPI регулируется условиями сервиса [proxyapi.ru](https://proxyapi.ru).
